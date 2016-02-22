@@ -9,3 +9,11 @@ Programme TV est une application Firefox OS, développée par des étudiants de 
 * Accéder au programme de télévision de la chaîne sélectionné depuis le menu de navigation.
 * Réparer le glissement  (SWYPE ) d'une page à l'autre.
 * Pouvoir fonctionner "offline" si on a précédemment téléchargé le fichier des programmes dans une session précédente et qu'on la stock dans le localstorage
+
+### Comment installer le projet.
+La liste des commandes à exécuter pour compiler et installer Programme TV est la suivante.
+#### Pour récupérer le projet :
+
+https://github.com/ProjetDLL/ApplicationFirefoxOS
+Pour récupérer le code modifié par les étudiants :
+https://github.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS
