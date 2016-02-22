@@ -12,8 +12,10 @@ Programme TV est une application Firefox OS, développée par des étudiants de 
 
 ### Comment installer le projet.
 La liste des commandes à exécuter pour compiler et installer Programme TV est la suivante.
-#### Pour récupérer le projet :
 
-https://github.com/ProjetDLL/ApplicationFirefoxOS
-Pour récupérer le code modifié par les étudiants :
-https://github.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS
+##### Pour récupérer le projet :
+`https://github.com/ProjetDLL/ApplicationFirefoxOS`
+
+##### Pour récupérer le code modifié par les étudiants :
+
+`https://github.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS`
