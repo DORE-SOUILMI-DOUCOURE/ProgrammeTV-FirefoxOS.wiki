@@ -29,5 +29,5 @@ La liste des commandes à exécuter pour compiler et installer Programme TV est 
 * Pour une chaîne sélectionnée par exemple France 2, on peut defiler son programme en temps réel.
 
 
-![](https://raw.githubusercontent.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS/master/img/image2.png)
+![](https://raw.githubusercontent.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS/master/img/image3.png)
 * Menu qui permet de lister toutes les chaînes de l’application , double-clic sur la chaîne souhaitée et puis le programme en cours s’affichera .
