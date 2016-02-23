@@ -19,3 +19,15 @@ La liste des commandes à exécuter pour compiler et installer Programme TV est 
 ##### Pour récupérer le code modifié par les étudiants :
 
 `https://github.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS`
+
+### Aperçue de l'application.
+##### la page d'accueil :
+![](https://raw.githubusercontent.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS/master/img/image0.png)
+* la page de démarrage présente une barre de rechargement, qui permet aux utilisateurs de visualiser le temps de demande
+
+![](https://raw.githubusercontent.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS/master/img/image1.png)
+* Pour une chaîne sélectionnée par exemple France 2, on peut defiler son programme en temps réel.
+
+
+![](https://raw.githubusercontent.com/DORE-SOUILMI-DOUCOURE/ProgrammeTV-FirefoxOS/master/img/image2.png)
+* Menu qui permet de lister toutes les chaînes de l’application , double-clic sur la chaîne souhaitée et puis le programme en cours s’affichera .
